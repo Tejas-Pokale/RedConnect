@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "726025027298",
+    "project_id": "redconnect112",
+    "storage_bucket": "redconnect112.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726025027298:android:196ee2dd771b5dd0e6e8bb",
+        "android_client_info": {
+          "package_name": "com.example.redconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRqhBWNT4-udEGe6bvlGeRsrG8nhwu1hI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

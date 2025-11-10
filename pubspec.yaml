@@ -1,0 +1,130 @@
+name: redconnect
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  flutter_easyloading: ^3.0.5
+  lottie: ^3.3.2
+  google_maps_flutter: ^2.14.0
+  logger: ^2.6.2
+  animated_theme_switcher: ^2.0.10
+  shared_preferences: ^2.5.3
+  firebase_auth: ^6.1.2
+  cloudinary_api: ^1.1.1
+  cloud_firestore: ^6.1.0
+  intl_phone_field: ^3.2.0
+  geolocator: ^14.0.2
+  smooth_page_indicator: ^1.2.1
+  geocoding: ^4.0.0
+  neopop: ^1.0.2
+  intl: ^0.20.2
+  timeline_tile: ^2.0.0
+  animated_text_kit: ^4.3.0
+  firebase_messaging: ^16.0.4
+  awesome_notifications: ^0.10.1
+  stream_chat_flutter: ^9.19.0
+  stream_chat: ^9.19.0
+  url_launcher: ^6.3.2
+  youtube_player_flutter: ^9.1.3
+  visibility_detector: ^0.4.0+2
+  icons_launcher: ^3.0.3
+  splash_master: ^0.0.3
+  firebase_storage: ^13.0.4
+  cached_network_image: ^3.4.1
+  phone_numbers_parser: ^9.0.16
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
+
+
+splash_master:
+  # ---- LIGHT THEME (Default) ----
+  color: '#FFFFFF'                      # white background for light mode
+  image: 'assets/images/logo4.png'      # logo for light theme
+  ios_content_mode: 'center'
+  android_gravity: 'center'
+
+  # ---- DARK THEME ----
+  color_dark_android: '#000000'         # black background for dark mode
+  image_dark_android: 'assets/images/logo5.png'
+  android_dark_gravity_key: 'center'
+
+  color_dark_ios: '#000000'
+  image_dark_ios: 'assets/images/logo5.png'
+  ios_dark_content_mode: 'center'
+
+  # ---- ANDROID 12+ ----
+  android_12_and_above:
+    color: '#FFFFFF'                    # background for light mode
+    image: 'assets/images/logo4.png'    # logo for light theme
+
+    color_dark: '#000000'               # background for dark mode
+    image_dark: 'assets/images/logo5.png'

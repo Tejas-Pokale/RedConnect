@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "redconnect112",
+          "appId": "1:726025027298:android:196ee2dd771b5dd0e6e8bb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "redconnect112",
+          "configurations": {
+            "android": "1:726025027298:android:196ee2dd771b5dd0e6e8bb",
+            "ios": "1:726025027298:ios:1fac331ff288063ae6e8bb",
+            "web": "1:726025027298:web:eceaebd8bd3f2e09e6e8bb"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint",
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ]
+}
